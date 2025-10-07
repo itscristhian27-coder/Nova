@@ -1,0 +1,9 @@
+﻿nova_app
+nova_page
+nova_action
+manifest
+import
+let
+return
+true
+false

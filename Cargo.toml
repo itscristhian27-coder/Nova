@@ -1,0 +1,7 @@
+﻿[workspace]
+members = [
+  "crates/nova-cli",
+  "crates/nova-compiler",
+  "crates/nova-vm",
+  "crates/nova-libs",
+]
